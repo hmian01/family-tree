@@ -1,0 +1,43 @@
+.chart-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.chart-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.chart-shell {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.chart-shell .card-body {
+  min-height: 0;
+}
+
+.chart-canvas-wrap {
+  flex: 1 1 auto;
+  min-height: 420px;
+}
+
+.chart-empty {
+  padding-top: 0.5rem;
+}
+
+@media (max-width: 992px) {
+  .chart-page {
+    padding: 0.75rem;
+  }
+
+  .chart-canvas-wrap {
+    min-height: 360px;
+  }
+}

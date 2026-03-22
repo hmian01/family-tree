@@ -1,0 +1,39 @@
+:root {
+  --text: #193f46;
+  --muted: #3f5e64;
+  --surface: #f9feff;
+  --border: #c9dce0;
+  --accent: #006a81;
+  --accent-soft: #74c0cf;
+  --accent-strong: #0f5562;
+  --soft-shadow: 0 10px 25px rgba(8, 65, 77, 0.08);
+
+  font-family: 'Avenir Next', 'Gill Sans', 'Trebuchet MS', sans-serif;
+  line-height: 1.45;
+  font-weight: 450;
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(91, 172, 189, 0.2), transparent 55%),
+    radial-gradient(circle at 100% 100%, rgba(0, 126, 129, 0.2), transparent 45%),
+    #eef6f8;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Palatino Linotype', Baskerville, 'Times New Roman', serif;
+  color: #0e4046;
+}
